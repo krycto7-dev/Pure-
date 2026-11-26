@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Warden Student Registry",
+    "slug": "warden-student-registry",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.warden.studentregistry"
+    }
+  }
+}
